@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=BenQ EW2790U Controls
+Comment=Adjust picture, eye care, audio and input on the EW2790U
+Exec=ew2790u
+Icon=local.ew2790u.Controls
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=BenQ;Display;Pilot;Brightness;Monitor;DDC;

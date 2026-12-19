@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+root="$(dirname "$(readlink -f "$0")")/usr"
+export PYTHONHOME="$root"
+export PYTHONPATH="$root/lib/python3/dist-packages"
+export LD_LIBRARY_PATH="$root/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export GI_TYPELIB_PATH="$root/lib/x86_64-linux-gnu/girepository-1.0"
+export XDG_DATA_DIRS="$root/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+exec "$root/bin/python3.12" -BSs "$root/bin/ew2790u" "$@"
